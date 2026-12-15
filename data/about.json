@@ -25,16 +25,18 @@
           "Què és INFRAESTRUCTURES? És un fons documental i bibliogràfic sobre pràctiques d’organització col·lectiva i creació artística col·laborativa a Catalunya.",
           "El fons està constituït per un conjunt coherent i especialitzat de textos, documents, llibres, fanzins, publicacions independents i materials autoeditats, així com documentació complementària vinculada a propostes catalanes d’organització col·lectiva, autoorganització cultural i pràctiques artístiques col·laboratives.",
           "La finalitat del fons és preservar la memòria de les pràctiques col·lectives i artístiques contemporànies de Catalunya, facilitar la recerca i la divulgació cultural i garantir la transmissió de coneixement productiu de col·lectivitat.",
-          "<a href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Link al catàleg digital del fons</a>.",
-          "Aquest fons bibliogràfic està supervisat sota la cura d'una arxivera."
-        ]
+          "Aquest fons bibliogràfic està supervisat sota la cura d'una arxivera.",
+          "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Consulta el catàleg digital</a></span>"
+        ],
+        "image": "fons-infraestructures"
       },
       {
         "title": "PASSAPORT DE FUSTES: Sistema cooperatiu de reutilització d'infraestructures culturals",
         "content": [
           "Transformem materials descartats en infraestructures culturals amb memòria. Recuperem, documentem i reactivem fustes procedents de museus, centres d'art, festivals i espais culturals perquè continuïn generant cultura en lloc de convertir-se en residus.",
           "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"proyecto.html?slug=passaport-de-fustes&amp;lang=ca\">Descobreix el projecte</a><a class=\"servei-cta\" href=\"proyecto.html?slug=col-labora&amp;lang=ca\">Vols col·laborar?</a></span>"
-        ]
+        ],
+        "image": "passaport-de-fustes"
       },
       {
         "title": "RESIDÈNCIA COL·LECTIUS: Residència artística de mitja-llarga durada per a col·lectius artístics.",
@@ -66,16 +68,18 @@
           "¿Qué es INFRAESTRUCTURES? Es un fondo documental y bibliográfico sobre prácticas de organización colectiva y creación artística colaborativa en Cataluña.",
           "El fondo está constituido por un conjunto coherente y especializado de textos, documentos, libros, fanzines, publicaciones independientes y materiales autoeditados, así como documentación complementaria vinculada a propuestas catalanas de organización colectiva, autoorganización cultural y prácticas artísticas colaborativas.",
           "La finalidad del fondo es preservar la memoria de las prácticas colectivas y artísticas contemporáneas de Cataluña, facilitar la investigación y la divulgación cultural y garantizar la transmisión de conocimiento productivo de la colectividad.",
-          "<a href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Enlace al catálogo digital del fondo</a>.",
-          "Este fondo bibliográfico está supervisado bajo el cuidado de una archivera."
-        ]
+          "Este fondo bibliográfico está supervisado bajo el cuidado de una archivera.",
+          "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Consulta el catálogo digital</a></span>"
+        ],
+        "image": "fons-infraestructures"
       },
       {
         "title": "PASSAPORT DE FUSTES: Sistema cooperativo de reutilización de infraestructuras culturales",
         "content": [
           "Transformamos materiales descartados en infraestructuras culturales con memoria. Recuperamos, documentamos y reactivamos maderas procedentes de museos, centros de arte, festivales y espacios culturales para que sigan generando cultura en lugar de convertirse en residuos.",
           "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"proyecto.html?slug=passaport-de-fustes&amp;lang=es\">Descubre el proyecto</a><a class=\"servei-cta\" href=\"proyecto.html?slug=col-labora&amp;lang=es\">¿Quieres colaborar?</a></span>"
-        ]
+        ],
+        "image": "passaport-de-fustes"
       },
       {
         "title": "RESIDENCIA COLECTIVOS: Residencia artística de media-larga duración para colectivos artísticos.",
@@ -107,16 +111,18 @@
           "What is INFRAESTRUCTURES? It is a documentary and bibliographic fund on practices of collective organization and collaborative artistic creation in Catalonia.",
           "The fund is made up of a coherent and specialized set of texts, documents, books, zines, independent publications, and self-published materials, as well as complementary documentation linked to Catalan proposals of collective organization, cultural self-organization, and collaborative artistic practices.",
           "The purpose of the fund is to preserve the memory of contemporary collective and artistic practices in Catalonia, facilitate research and cultural dissemination, and guarantee the transmission of productive collective knowledge.",
-          "<a href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Link to the fund's digital catalog</a>.",
-          "This bibliographic fund is supervised under the care of an archivist."
-        ]
+          "This bibliographic fund is supervised under the care of an archivist.",
+          "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"https://docs.google.com/spreadsheets/d/1Rl2r5tvw1Tzj45KfsR0lO6Dsi7_Oeg1gTWvdIFwS2WQ/edit?gid=0#gid=0\">Browse the digital catalogue</a></span>"
+        ],
+        "image": "fons-infraestructures"
       },
       {
         "title": "PASSAPORT DE FUSTES: Cooperative system for reusing cultural infrastructures",
         "content": [
           "We transform discarded materials into cultural infrastructures with memory. We recover, document and reactivate wood from museums, art centres, festivals and cultural spaces so it keeps generating culture instead of becoming waste.",
           "<span class=\"servei-cta-row\"><a class=\"servei-cta\" href=\"proyecto.html?slug=passaport-de-fustes&amp;lang=en\">Discover the project</a><a class=\"servei-cta\" href=\"proyecto.html?slug=col-labora&amp;lang=en\">Want to collaborate?</a></span>"
-        ]
+        ],
+        "image": "passaport-de-fustes"
       },
       {
         "title": "COLLECTIVE RESIDENCY: Mid- to long-term artistic residency for artistic collectives.",

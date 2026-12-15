@@ -57,6 +57,9 @@ for (const { slug } of entries) {
     if (!existsSync(at('projects', slug, 'img', f))) errors.push(`${rel}: no trobo projects/${slug}/img/${f}`);
   }
 }
+for (const [l, list] of Object.entries(about.services || {})) for (const s of Array.isArray(list) ? list : []) {
+  if (s?.image && !existsSync(at('data', 'serveis', `${s.image}.webp`))) errors.push(`data/about.json → services → ${l}: no trobo data/serveis/${s.image}.webp`);
+}
 if (errors.length) fail(errors.join('\n✗ '));
 for (const d of readdirSync(at('projects'))) {
   if (existsSync(at('projects', d, 'project.json')) && !projects[d]) console.warn(`⚠ projects/${d} no surt a data/site.json → lists: no es publica`);

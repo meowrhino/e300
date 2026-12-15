@@ -130,6 +130,8 @@ function renderServeis(serveis, lang) {
 
     const details = document.createElement('details');
     details.className = 'servei-accordion';
+    // el dibujo de fondo (data/serveis/<image>.webp); URL entera, que un url() relativo en una variable falla
+    if (servei.image) details.style.setProperty('--fons', `url("${new URL(`data/serveis/${servei.image}.webp`, document.baseURI).href}")`);
     details.addEventListener('toggle', () => {
       if (details.dataset.skipScroll === 'true') {
         details.dataset.skipScroll = '';

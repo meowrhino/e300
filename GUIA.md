@@ -8,6 +8,7 @@
 data/site.json             el nom, la descripció per a Google i els projectes de la home, en ordre
 data/about.json            les seccions de la home: descripció, serveis, equipaments, contacte i membres
 data/estatuts.json         els estatuts
+data/serveis/              el dibuix de fons de cada servei: <nom>.webp, i al servei "image": "<nom>"
 projects/<nom>/            un projecte, una carpeta:
   project.json               els seus textos
   img/                       les seves imatges: 01.webp, 02.webp… i la de la home
