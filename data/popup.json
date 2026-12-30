@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/popup.json",
+  "visible": true,
+  "title": {
+    "ca": "NO TOT ESTÀ DIT.\nTOT ESTÀ PER DISCUTIR.",
+    "es": "NO TODO ESTÁ DICHO.\nTODO ESTÁ POR DISCUTIR.",
+    "en": "NOT EVERYTHING HAS BEEN SAID.\nEVERYTHING IS UP FOR DISCUSSION."
+  },
+  "text": "BRIDA núm. 02 — DISCUSSIÓ",
+  "price": {
+    "ca": "10 € (IVA inclòs)",
+    "es": "10 € (IVA incluido)",
+    "en": "10 € (VAT included)"
+  },
+  "button": {
+    "ca": "COMPRAR BRIDA núm. 02",
+    "es": "COMPRAR BRIDA núm. 02",
+    "en": "BUY BRIDA núm. 02"
+  },
+  "mail": {
+    "to": "estructuras3000info@gmail.com",
+    "subject": {
+      "ca": "Comprar BRIDA núm. 02",
+      "es": "Comprar BRIDA núm. 02",
+      "en": "Buy BRIDA núm. 02"
+    },
+    "body": {
+      "ca": ["Hola!", "Vull comprar BRIDA núm. 02 — DISCUSSIÓ (10 €, IVA inclòs).", "El meu nom és: "],
+      "es": ["¡Hola!", "Quiero comprar BRIDA núm. 02 — DISCUSSIÓ (10 €, IVA incluido).", "Mi nombre es: "],
+      "en": ["Hi!", "I would like to buy BRIDA núm. 02 — DISCUSSIÓ (10 €, VAT included).", "My name is: "]
+    }
+  }
+}

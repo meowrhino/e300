@@ -21,6 +21,7 @@ del cliente.
 data/site.json         el nombre, la descripción y "lists": los proyectos de la home (ocultos: visible: false)
 data/about.json        las secciones de la home: descripció, serveis, equipaments, contacte, membres
 data/estatuts.json     los estatutos
+data/popup.json        el popup de la home (js/popup.js); visible: false lo apaga
 projects/<slug>/       un proyecto: project.json (title, summary, text, image, photos, thumbnail…) + img/
 schema/                qué campos lleva cada JSON (VS Code, el build y la vista previa)
 index.html, proyecto.html   las plantillas, y la vista previa con Live Server

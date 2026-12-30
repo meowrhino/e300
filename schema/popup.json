@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/popup.json: la finestra que surt en entrar a la home",
+  "description": "data/popup.json: la finestra que surt en entrar a la home, amb un botó que obre un correu ja escrit. VS Code, el build i la vista prèvia fan servir aquest fitxer per revisar-la.",
+  "type": "object",
+  "required": [
+    "visible",
+    "title",
+    "button",
+    "mail"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "_": {
+      "type": "string"
+    },
+    "visible": {
+      "type": "boolean",
+      "description": "true: surt. false: no surt (i els textos es queden desats)."
+    },
+    "title": {
+      "description": "La frase gran. \\n salta de línia. Un text, o en els tres idiomes { \"ca\": \"…\", \"es\": \"…\", \"en\": \"…\" }.",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "ca"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "ca": {
+              "type": "string"
+            },
+            "es": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "text": {
+      "description": "La línia de sota. Un text, o en els tres idiomes { \"ca\": \"…\", \"es\": \"…\", \"en\": \"…\" }.",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "ca"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "ca": {
+              "type": "string"
+            },
+            "es": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "price": {
+      "description": "El preu. Un text, o en els tres idiomes { \"ca\": \"…\", \"es\": \"…\", \"en\": \"…\" }.",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "ca"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "ca": {
+              "type": "string"
+            },
+            "es": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "button": {
+      "description": "El text del botó, sense els claudàtors. Un text, o en els tres idiomes { \"ca\": \"…\", \"es\": \"…\", \"en\": \"…\" }.",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "required": [
+            "ca"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "ca": {
+              "type": "string"
+            },
+            "es": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "mail": {
+      "type": "object",
+      "required": [
+        "to",
+        "subject",
+        "body"
+      ],
+      "additionalProperties": false,
+      "description": "El correu que s'obre en clicar el botó.",
+      "properties": {
+        "to": {
+          "type": "string",
+          "pattern": "^[^@\\s]+@[^@\\s]+$",
+          "description": "A qui s'envia."
+        },
+        "subject": {
+          "description": "L'assumpte. Un text, o en els tres idiomes { \"ca\": \"…\", \"es\": \"…\", \"en\": \"…\" }.",
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "required": [
+                "ca"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "ca": {
+                  "type": "string"
+                },
+                "es": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "body": {
+          "type": "object",
+          "required": [
+            "ca"
+          ],
+          "additionalProperties": false,
+          "description": "El missatge, una llista de paràgrafs per idioma.",
+          "properties": {
+            "ca": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "es": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "en": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

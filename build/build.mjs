@@ -42,7 +42,8 @@ const schema = (t) => JSON.parse(readFileSync(at('schema', `${t}.json`), 'utf8')
 const site = read('data/site.json');
 const about = read('data/about.json');
 const errors = [...validar(site, schema('site'), 'data/site.json'), ...validar(about, schema('about'), 'data/about.json'),
-  ...validar(read('data/estatuts.json'), schema('estatuts'), 'data/estatuts.json')];
+  ...validar(read('data/estatuts.json'), schema('estatuts'), 'data/estatuts.json'),
+  ...validar(read('data/popup.json'), schema('popup'), 'data/popup.json')];
 const entries = errors.length ? [] : entriesOf(site);
 const projects = {};
 for (const { slug } of entries) {

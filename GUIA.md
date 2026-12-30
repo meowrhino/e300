@@ -8,6 +8,7 @@
 data/site.json             el nom, la descripció per a Google i els projectes de la home, en ordre
 data/about.json            les seccions de la home: descripció, serveis, equipaments, contacte i membres
 data/estatuts.json         els estatuts
+data/popup.json            la finestra que surt en entrar (ara, BRIDA)
 data/serveis/              el dibuix de fons de cada servei: <nom>.webp, i al servei "image": "<nom>"
 projects/<nom>/            un projecte, una carpeta:
   project.json               els seus textos
@@ -58,6 +59,16 @@ posar, dins de les claus prem **Ctrl+Espai**. Ho sap per la primera línia de ca
 | `video` | *opcional*: un vídeo (`src` de l'iframe, `width`, `height`) |
 | `thumbnail` | la imatge de la home, de `img/` |
 | `card` | *opcional*: el títol o el resum de la home, si han de ser diferents dels de la fitxa |
+
+## La finestra que surt en entrar (`data/popup.json`)
+
+Surt un cop per visita, a la home. Per treure-la: `"visible": false` (els textos es queden desats).
+
+| camp | què fa |
+|---|---|
+| `title`, `text`, `price` | la frase gran, la línia de sota i el preu |
+| `button` | el text del botó, sense els claudàtors `[ ]` |
+| `mail` | el correu que s'obre en clicar: a qui (`to`), l'assumpte (`subject`) i el missatge (`body`), un paràgraf per línia |
 
 ## Veure-ho abans de pujar-ho
 

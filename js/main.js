@@ -8,6 +8,7 @@ import { renderProject } from './project.js';
 import { initLanguageSelector, getCurrentLang, getTranslation } from './i18n.js';
 import { initMenu, updateMenuLanguage } from './menu.js';
 import { initUI } from './ui.js';
+import { initPopup } from './popup.js';
 
 // Detectar tipo de página
 const pageType = document.body.dataset.pageType;
@@ -114,6 +115,9 @@ async function initHome() {
     
     // Renderizar el home
     await refreshHomeContent(homeData);
+    
+    // Si el popup falla, la home sigue igual
+    initPopup().catch((error) => console.error('[main] Error en el popup:', error));
     
     const handleLanguageChange = () => {
       withLangTransition(() => refreshHomeContent(homeData, { updateMenu: true }));

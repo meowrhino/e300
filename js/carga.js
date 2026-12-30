@@ -57,6 +57,9 @@ export async function getHome() {
   return homeOld(site, about, projects);
 }
 
+// la finestra que surt en entrar a la home (popup.js)
+export const getPopup = () => checked('data/popup.json', 'popup');
+
 // la forma de data/<slug>/<slug>.json d'abans
 export async function getProject(slug) { return projectOld(slug, await project(slug)); }
 
