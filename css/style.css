@@ -140,6 +140,16 @@ a.link-con-href:hover {
     min-height: 100vh;
 }
 
+/* En el móvil, 100vh cuenta también lo que tapan las barras del navegador y el logo queda bajo.
+   svh es lo que se ve con las barras puestas, y no salta al hacer scroll; dvh, por si el
+   navegador da un svh demasiado alto */
+@supports (height: 1svh) {
+    #logo-container,
+    #logo-container--404 {
+        min-height: min(100svh, 100dvh);
+    }
+}
+
 #logoe3000 {
     display: block;
     margin-left: auto;
